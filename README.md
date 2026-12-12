@@ -1,4 +1,13 @@
-## Hi there 👋
+Hi, I'm Anushka 👋
+
+I'm a computer science student who loves building robust backends and intelligent systems. Most of my work is backend development with Java and Spring Boot, where I focus on clean, scalable services and solid system design.
+
+I'm also deeply interested in machine learning and AI. I work on predictive modeling, deep learning, and time series forecasting, and these days I'm exploring Generative AI: LLM-powered apps, RAG pipelines, and agentic systems that can reason and act.
+
+Always learning, always shipping. This is where I put what I build.
+
+🛠 Tech: Java • Spring Boot • Python • SQL • REST APIs • Machine Learning • Deep Learning • LLMs • RAG • Agentic AI • Git
+🧠 Fundamentals: Data Structures & Algorithms • System Design
 
 <!--
 **AnushkaTantia/anushkaTantia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
